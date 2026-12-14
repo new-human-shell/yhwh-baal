@@ -16,3 +16,7 @@ dist:
 
 clean:
 	rm -rf build dist
+
+
+.PHONY: db
+db: ; @cat -- README.md
