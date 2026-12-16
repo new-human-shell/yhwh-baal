@@ -2,7 +2,7 @@
 
 Baal opens the YHWH terminal workspace in the framed layout with a navigation
 grid, Places, and a file preview. It runs the native workspace from
-[yhwh-shaddai](https://github.com/the-third-mountain/yhwh-shaddai).
+[yhwh-shaddai](https://github.com/new-human-shell/yhwh-shaddai).
 
 ```sh
 make install
